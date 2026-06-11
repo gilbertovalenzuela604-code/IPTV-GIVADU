@@ -1,0 +1,334 @@
+#EXTM3U
+#EXTM3U
+#EXTINF:-1 tvg-
+http://161.0.157.9/PLTV/88888888/224/3221226828/index.m3u8
+#EXTINF:-1 tvg-logo="http://puu.sh/mb4wQ/6cd02167d4.png" group-
+http://161.0.157.7/PLTV/88888888/224/3221226793/03.m3u8
+#EXTINF:-1 tvg-
+http://161.0.157.6/PLTV/88888888/224/3221226321/index.m3u8
+#EXTINF:-1 tvg-logo="http://z.cdn.entutele.com/media/channels/medium/hbo-
+http://161.0.157.5/PLTV/88888888/224/3221227026/03.m3u8
+#EXTINF:-1,LISTA DE ELIEZER CASTAÑEDA GRATIS.
+http://ELIEZER CASTAÑEDA
+https://c1.staticflickr.com/5/4033/4338999747_916010ff6c_b.jpg
+#EXTINF:-1, FOX ACTION
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=753994&f=.m3u8
+#EXTINF:-1, SPACE
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762211&f=.m3u8
+#EXTINF:-1, TELEMUNDO INT.
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762212&f=.m3u8
+#EXTINF:-1, DHE
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762213&f=.m3u8
+#EXTINF:-1, FOX COMEDY
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762214&f=.m3u8
+#EXTINF:-1, GOLDEN PLUS
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762230&f=.m3u8
+#EXTINF:-1, GOLDEN PREMIER
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762231&f=.m3u8
+#EXTINF:-1, FOX MOVIES
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762232&f=.m3u8
+#EXTINF:-1, NICK
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762233&f=.m3u8
+#EXTINF:-1, CLARO CINEMA
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762234&f=.m3u8
+#EXTINF:-1, HBO FAMILY
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762235&f=.m3u8
+#EXTINF:-1, FX
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762236&f=.m3u8
+#EXTINF:-1, TNT SERIES
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762237&f=.m3u8
+#EXTINF:-1, CINE LATINO
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762242&f=.m3u8
+#EXTINF:-1, FOX LIFE
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762243&f=.m3u8
+#EXTINF:-1, NAT GEO WILD
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762245&f=.m3u8
+#EXTINF:-1, WARNER
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762246&f=.m3u8
+#EXTINF:-1, LIFE TIME
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762247&f=.m3u8
+#EXTINF:-1, FOX CLASSICS
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762248&f=.m3u8
+#EXTINF:-1, FOX CINEMA
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762249&f=.m3u8
+#EXTINF:-1, CINECANAL
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762252&f=.m3u8
+#EXTINF:-1, TNT
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762262&f=.m3u8
+#EXTINF:-1, MAX UP
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762271&f=.m3u8
+#EXTINF:-1, HBO 2
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762272&f=.m3u8
+#EXTINF:-1, AXN
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762275&f=.m3u8
+#EXTINF:-1, CINEMAX
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762276&f=.m3u8
+#EXTINF:-1, UNIVERSAL
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762277&f=.m3u8
+#EXTINF:-1, TOONCAST
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762278&f=.m3u8
+#EXTINF:-1, SONY
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762280&f=.m3u8
+#EXTINF:-1, E! ENTRETAIMENT
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762281&f=.m3u8
+#EXTINF:-1, AZMUNDO
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762282&f=.m3u8
+#EXTINF:-1, MULTIPREMIER
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762283&f=.m3u8
+#EXTINF:-1, PASIONES
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762286&f=.m3u8
+#EXTINF:-1, LAS ESTRELLAS
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762288&f=.m3u8
+#EXTINF:-1, MAX PRIME
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762299&f=.m3u8
+#EXTINF:-1, CINEMA DINAMITA
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762300&f=.m3u8
+#EXTINF:-1, FOX
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762301&f=.m3u8
+#EXTINF:-1, HBO SIGNATURE
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762302&f=.m3u8
+#EXTINF:-1, PARAMOUNT
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762305&f=.m3u8
+#EXTINF:-1, DE PELICULA
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=758453&f=.m3u8
+#EXTINF:-1, ID
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=758466&f=.m3u8
+#EXTINF:-1, MULTIPREMIER
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=758475&f=.m3u8
+#EXTINF:-1, TNT
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=758477&f=.m3u8
+#EXTINF:-1, FOX FAMILY
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762156&f=.m3u8
+#EXTINF:-1, HBO PLUS
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762157&f=.m3u8
+#EXTINF:-1, FOX ACTION
+http://158.69.199.21/claroltv/claro.php?calidad=4&canal=762193&f=.m3u8
+#EXTINF:-1 DEPORTES SPORT
+https://storage.clubsantos.mx/noticias/b/849.jpg
+#EXTINF:-1, FOX SPORTS 2
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL173/PROFILE03.m3u8
+#EXTINF:-1, FOX SPORTS 3
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL178/PROFILE03.m3u8
+#EXTINF:-1,FOX SPORTS
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL194/PROFILE03.m3u8
+#EXTINF:-1,FOX SPORTS HD
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL194/PROFILE05.m3u8
+#EXTINF:-1, ESPN+
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL516/PROFILE03.m3u8
+#EXTINF:-1, ESPN 3
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL520/PROFILE03.m3u8
+#EXTINF:-1, FOX SPORTS
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL522/PROFILE03.m3u8
+#EXTINF:-1, FOX SPORTS 2
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL527/PROFILE03.m3u8
+#EXTINF:-1, FOX SPORTS
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL528/PROFILE03.m3u8
+#EXTINF:-1, ESPN
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL558/PROFILE03.m3u8
+#EXTINF:-1, ESPN 2
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL561/PROFILE03.m3u8
+#EXTINF:-1, AYM SPORT
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL576/PROFILE03.m3u8
+#EXTINF:-1, IMPACT Wrestling
+http://swf.x10.bz/swe/twich.php?canal=impactwrestling&f=.m3u8
+#EXTINF:-1, RedBull
+http://swf.x10.bz/swe/twich.php?canal=redbull&f=.m3u8
+#EXTINF:-1, Eleven Sports Next
+http://swf.x10.bz/swe/twich.php?canal=elevensportsnext&f=.m3u8
+#EXTINF:-1,Gol Tv Ecuador
+http://wohuogai.com:58000/live/SD_876yikjBSD86TOILAB/65hbjjt787iun/4542.t
+#EXTINF:-1 tvg-logo="http://i.imgur.com/Kkj5IF9.png"  group-
+http://edge1.cl.grupoz.cl/cdofree/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://i.imgur.com/Kkj5IF9.png"  group-
+http://edge1.cl.grupoz.cl/cdofree/live/chunklist_w822432298.m3u8
+#EXTINF:-1 tvg-logo="http://www.chingonatv.com/wp-
+http://sl.cdn.iutpcdn.com/LIVE/H01/CANAL558/PROFILE03.m3u8
+#EXTINF:-1 tvg-logo="http://i.imgur.com/6FLVrA9.png" group-
+http://tv.nousiptv.com:25462/live/Demetrio/Demetrio/3614.m3u8
+#EXTINF:-1 tvg-logo="http://i.imgur.com/MALrAFv.png" group-
+http://tv.nousiptv.com:25462/live/Demetrio/Demetrio/3615.m3u8
+#EXTINF:-1 tvg-logo="http://i.imgur.com/tsBxDxY.png" group-
+http://tv.nousiptv.com:25462/live/Demetrio/Demetrio/2045.m3u8
+#EXTINF:-1 tvg-logo="http://i.imgur.com/qXuM4hT.png" group-
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/3272.m3u8
+#EXTINF:-1 tvg-logo="http://i.imgur.com/qXuM4hT.png" group-
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/3271.m3u8
+#EXTINF:0,ESPN Plus Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20313.m3u8
+#EXTINF:0,ESPN Plus MX
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20312.m3u8
+#EXTINF:0,ESPN 3 Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20311.m3u8
+#EXTINF:0,ESPN 3 MX
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20310.m3u8
+#EXTINF:0,ESPN 2 Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20309.m3u8
+#EXTINF:0,ESPN 2 MX
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20308.m3u8
+#EXTINF:0,ESPN 1 Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20307.m3u8
+#EXTINF:0,ESPN 1
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20306.m3u8
+#EXTINF:0,Fox Sports 3 Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20256.m3u8
+#EXTINF:0,Fox Sports 3 MX
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20255.m3u8
+#EXTINF:0,Fox Sports 2 Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20254.m3u8
+#EXTINF:0,Fox Sports 2 MX
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20253.m3u8
+#EXTINF:0,Fox Sports 1 Sur
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20252.m3u8
+#EXTINF:0,Fox Sports 1 MX
+#EXTVLCOPT:network-caching=1000
+http://micine.club:8080/live/Desdetuiphoneapp/buenosdias/%20251.m3u8
+#EXTINF:-1 tvg-
+http://196.234.81.22:25461/live/12341234/12341234/3684.m3u8
+#EXTINF:-1 tvg-logo="https://soombo.com/assets/images/200_1456428050.png"
+http://196.234.81.22:25461/live/12341234/12341234/3683.m3u8
+#EXTINF:-1 tvg-logo="https://sport-tv-
+http://196.234.81.22:25461/live/12341234/12341234/3682.m3u8
+#EXTINF:-1 tvg-
+http://196.234.81.22:25461/live/12341234/12341234/3681.m3u8
+#EXTINF:-1 tvg-
+http://196.234.81.22:25461/live/12341234/12341234/3680.m3u8
+#EXTINF:-1 tvg-
+http://196.234.81.22:25461/live/12341234/12341234/4785.m3u8
+#EXTINF:-1 tvg-logo="http://futbolonline.xyz/images/Sky1.jpg" group-
+http://196.234.81.22:25461/live/12341234/12341234/4784.m3u8
+#EXTINF:-1 tvg-logo="http://tvcric.co/wp-content/uploads/2014/05/Sky-
+http://196.234.81.22:25461/live/12341234/12341234/4783.m3u8
+#EXTINF:-1 tvg-logo="http://tvcric.co/wp-content/uploads/2014/05/Sky-
+http://196.234.81.22:25461/live/12341234/12341234/4778.m3u8
+#EXTINF:-1 tvg-logo="http://tvcric.co/wp-content/uploads/2014/05/Sky-
+http://196.234.81.22:25461/live/12341234/12341234/4782.m3u8
+#EXTINF:-1 tvg-logo="https://2.bp.blogspot.com/-
+http://196.234.81.22:25461/live/12341234/12341234/4779.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT LA LIGA" tvg-logo="" group-
+http://tv.iptv5region.com:25461/live/DanielZavala02/U6rED7RTQi/4352.ts
+#EXTINF:-1 tvg-id="" tvg-name="DIRECT TV 2" tvg-
+#EXTINF:-1 tvg-id="" tvg-name="DIRECT TV" tvg-
+http://tv.iptv5region.com:25461/live/DanielZavala02/U6rED7RTQi/2262.ts
+#EXTINF:-1 tvg-id="" tvg-name="DIRECT TV" tvg-
+http://tv.iptv5region.com:25461/live/DanielZavala02/U6rED7RTQi/1667.ts
+#EXTINF:-1 tvg-id="" tvg-name="DIRECT TV" tvg-
+http://tv.iptv5region.com:25461/live/DanielZavala02/U6rED7RTQi/2263.ts
+#EXTINF:-1 tvg-id="" tvg-name="MOVISTAR FUTBOL" tvg-
+http://tv.iptv5region.com:25461/live/DanielZavala02/U6rED7RTQi/384.ts
+#EXTINF:0,BEIN SPORT LA LIGA
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2036.m3u8
+#EXTINF:0,BEI1N SPORT USA
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2336.m3u8
+#EXTINF:0,TVE
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2245.m3u8
+#EXTINF:0,CDO BASICO
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2685.m3u8
+#EXTINF:0,GOL TV
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1582.m3u8
+#EXTINF:0,ESPN
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/276.m3u8
+#EXTINF:0,ESPN 2
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/272.m3u8
+#EXTINF:0,ESPN 3
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1692.m3u8
+#EXTINF:0,DIRECTV SPORTS
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/3053.m3u8
+#EXTINF:0,FOX SPORTS CHILE
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/693.m3u8
+#EXTINF:0,FOX SPORT ARG
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2312.m3u8
+#EXTINF:0,FOX SPORT VEN
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2313.m3u8
+#EXTINF:0,FOX SPORT 1
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1709.m3u8
+#EXTINF:0,FOX SPORTS 2
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/694.m3u8
+#EXTINF:0,FOX SPORTS 3
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1714.m3u8
+#EXTINF:0,TYC SPORTS
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1612.m3u8
+#EXTINF:0,SUPER TV
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1697.m3u8
+#EXTINF:0,MOVISTAR MOTOGP
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/1484.m3u8
+#EXTINF:0,REAL MADRID
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/294.m3u8
+#EXTINF:0,DEPORTV
+#EXTVLCOPT:network-caching=1000
+http://186.33.227.198/DXTV/smil:DXTV.smil/playlist.m3u8
+#EXTINF:0,EUROSPORT
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/772.m3u8
+#EXTINF:0,CNT SPORT PPV1
+#EXTVLCOPT:network-caching=1000
+http://aleman.mine.nu:8000/live/ji63ZDq7IC/bKkMD2tBv6/2311.m3u8
+#EXTINF:0, MLB | HD
+http://mlblive-
+#EXTINF:0, Mundo Auto Television | HD
+https://593b04c4c5670.streamlock.net/8702/8702/chunklist.m3u8
+#EXTINF:0, Rugby TV | SD
+http://fra01-edge01.itdc.ge/rtv/tracks-v1a1/index.m3u8
+#EXTINF:0, CDO Premium
+http://edge1.cl.grupoz.cl/cdofree/live/playlist.m3u8
+#EXTINF:-1,KTV Sport Kuwait
+https://svs.itworkscdn.net/ktvsportslive/ksports.smil/chunklist.m3u8
+#EXTINF:-1,SportsTV
+http://stream.sportstv.com.tr:1935/sportstv/SportsTV3/playlist.m3u8
+#EXTINF:-1,Pac 12 Arizona
+http://p12a-lh.akamaihd.net/i/arizona_delivery@199730/master.m3u8
+#EXTINF:-1,Pac 12 Bay Area
+http://p12b-lh.akamaihd.net/i/bayarea_delivery@429334/master.m3u8
+#EXTINF:-1,Pac 12 Los Angeles
+http://p12l-lh.akamaihd.net/i/la_delivery@425541/master.m3u8
+#EXTINF:-1,Pac 12 Mountain
+http://p12m-lh.akamaihd.net/i/mountain_delivery@428912/master.m3u8
+#EXTINF:-1,Pac 12 Oregon
+http://p12o-lh.akamaihd.net/i/oregon_delivery@103261/master.m3u8
+#EXTINF:-1,Pac 12 Washington
+http://p12w-lh.akamaihd.net/i/washington_delivery@426584/master.m3u8
+#EXTINF:-1,Dubai Sports
+http://dmi.mangomolo.com:1935/dubaisports/smil:dubaisports.smil/master.m3
+#EXTINF:-1,100% Automoto (BG)
+http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
+#EXTINF:-1,Wapa Deportes
+https://dcunilive30-lh.akamaihd.net/i/dclive_1@535231/master.m3u8
+#EXTINF:-1,Mundo Auto
+https://593b04c4c5670.streamlock.net/8702/8702/chunklist_w393925018.m3u8
+#EXTINF:-1 tvg-
+http://aleiptv.mine.nu:8000/aaron/1234/1013
+#EXTINF:-1 tvg-id="" tvg-name="TNT SPORTS HD" tvg-
+http://aleiptv.mine.nu:8000/aaron/1234/14109
+#EXTINF:-1 tvg-
+http://aleiptv.mine.nu:8000/aaron/1234/277
